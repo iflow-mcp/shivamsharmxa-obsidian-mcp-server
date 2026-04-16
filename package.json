@@ -1,12 +1,12 @@
 {
-  "name": "obsidian-claude-mcp",
+  "name": "@iflow-mcp/shivamsharmxa-obsidian-claude-mcp",
   "version": "1.0.0",
   "description": "A local MCP server that exposes your Obsidian vault as structured tools for Claude.ai",
   "type": "module",
   "main": "dist/index.cjs",
   "types": "dist/index.d.cts",
   "bin": {
-    "obsidian-mcp": "dist/index.cjs"
+    "iflow-mcp-shivamsharmxa-obsidian-claude-mcp": "dist/index.cjs"
   },
   "scripts": {
     "dev": "tsx src/index.ts",
